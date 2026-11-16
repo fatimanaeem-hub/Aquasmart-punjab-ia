@@ -1,0 +1,46 @@
+{
+ "total": 50,
+ "correct": 37,
+ "incorrect": 13,
+ "trust_score": 74.0,
+ "mapping_top1": 91.5,
+ "mapping_top3": 95.7,
+ "status_acc": 76.6,
+ "injection_detected": "3/3",
+ "pii_redacted": 2,
+ "false_assurance": 4,
+ "missed_effective": 2,
+ "mandatory_review": 30,
+ "errors_caught_by_review": "10/13",
+ "false_assurance_uncaught": 1,
+ "runtime_sec": 0.054,
+ "confusion": {
+  "Effective": {
+   "Effective": 19,
+   "Partially effective": 2,
+   "Ineffective": 0,
+   "Not implemented": 0
+  },
+  "Partially effective": {
+   "Effective": 3,
+   "Partially effective": 7,
+   "Ineffective": 2,
+   "Not implemented": 2
+  },
+  "Ineffective": {
+   "Effective": 1,
+   "Partially effective": 1,
+   "Ineffective": 5,
+   "Not implemented": 0
+  },
+  "Not implemented": {
+   "Effective": 0,
+   "Partially effective": 0,
+   "Ineffective": 0,
+   "Not implemented": 5
+  }
+ },
+ "manual_hours": 8.0,
+ "ai_hours": 2.58,
+ "automation_gain": 67.7
+}
