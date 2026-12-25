@@ -8,6 +8,8 @@ A complete Information Assurance and GRC program for **AquaSmart Punjab (ASP)**,
 It covers assets, risks, controls, PISF 2026 compliance, audit, IAM, BC/DR, incident response, cloud/IoT/OT security,
 AI governance, post-quantum readiness, a 3-year roadmap and an AI tool that automates audit evidence review.
 
+**Stack:** Python, scikit-learn, Excel
+
 ## Headline results
 
 | Measure | Result |
@@ -32,13 +34,17 @@ AI governance, post-quantum readiness, a 3-year roadmap and an AI tool that auto
 | `ASP_Master_Registers.xlsx` | The five registers + live Scoring sheet (change a status and the scores recalculate) |
 | `copilot_output.csv`, `copilot_gap_report.md`, `copilot_metrics.json` | AI outputs (recreated each time `evidence_copilot.py` runs) |
 | `ASP_Dashboard.html` | Dashboard page (recreated by `dashboard.py`) |
-| `reports/` | Final report (Word + PDF) |
+| [`ASP_Final_Project_Report.pdf`](ASP_Final_Project_Report.pdf) | Final report |
 
 ## The automated task
 
 **Audit evidence review and control gap analysis.** Manual: ~6 min per evidence note + 3 h report writing (8.0 h for 50 notes).
 AI-assisted: 2.6 h, because the Copilot drafts the mapping, rating and recommendations and a human auditor approves every finding.
 It runs fully offline (no external AI service), hides CNIC/phone/email, and quarantines prompt-injection attempts.
+
+### How well the AI did
+
+On 50 labelled evidence notes, the Copilot got 37 fully right (74%). It caught all 3 prompt-injection attempts. Of its 13 mistakes, 10 were in notes it had already flagged for human review, which is why an auditor approves every result.
 
 ## How to run
 
